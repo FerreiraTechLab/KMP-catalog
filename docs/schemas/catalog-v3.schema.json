@@ -150,7 +150,8 @@
         "sha256": {"$ref": "#/$defs/sha256"},
         "infoHash": {"$ref": "#/$defs/infoHash"},
         "magnet": {"type": "string", "pattern": "^magnet:\\?xt=urn:btih:"},
-        "torrent": {"type": "string", "contentEncoding": "base64", "maxLength": 90000}
+        "torrent": {"type": "string", "contentEncoding": "base64", "maxLength": 90000},
+        "releaseSignature": {"type": "string", "contentEncoding": "base64", "pattern": "^[A-Za-z0-9+/]{86}==$"}
       }
     },
     "install": {
