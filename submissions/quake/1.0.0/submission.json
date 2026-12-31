@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "quake",
+    "name": "Quake ",
+    "description": "Quake é um jogo clássico de tiro em primeira pessoa (FPS) em 3D, lançado originalmente em 22 de junho de 1996 pela id Software, que misturou fantasia sombria, horror cósmico lovecraftiano e ação rápida para redefinir os jogos de PC.",
+    "homepage": "https://github.com/romadu/yquake2",
+    "source": "https://github.com/romadu/yquake2",
+    "license": "GNU GENERAL",
+    "porter": {
+      "name": "Romadu",
+      "url": "https://github.com/romadu"
+    },
+    "redistribution": {
+      "allowed": true,
+      "evidence": "https://github.com/romadu/yquake2?tab=License-1-ov-file"
+    }
+  },
+  "submitter": {
+    "name": "Romadu",
+    "url": "https://github.com/romadu"
+  },
+  "release": {
+    "version": "1.0.0",
+    "revision": 1,
+    "channel": "stable",
+    "publishedAt": "2026-12-31T20:21:34.910Z",
+    "notes": "",
+    "variants": [
+      {
+        "id": "aarch64-portmaster",
+        "priority": 100,
+        "requiredCapabilities": [],
+        "compatibility": {
+          "architectures": [
+            "aarch64"
+          ],
+          "firmwares": {
+            "include": [
+              "darkos",
+              "rocknix",
+              "aurknix",
+              "muos"
+            ]
+          }
+        },
+        "requirements": {
+          "readyToRun": true,
+          "minimumRamMB": 128,
+          "analogSticks": 0,
+          "renderers": [],
+          "runtimes": []
+        },
+        "package": {
+          "path": "packages/quake.zip",
+          "sizeBytes": 9020331,
+          "sha256": "ce776d14ea4fa9d6d16d8c1438d2b74c70de59adf938849d0d48948f3c40a414"
+        },
+        "install": {
+          "portId": "quake",
+          "paths": [
+            "Quake.sh",
+            "quake"
+          ],
+          "userDataPaths": []
+        },
+        "checks": [
+          "hash",
+          "zip-layout",
+          "launcher",
+          "license"
+        ]
+      }
+    ]
+  }
+}
