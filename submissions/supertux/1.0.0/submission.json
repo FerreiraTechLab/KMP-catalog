@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "supertux",
+    "name": "Super Tux",
+    "description": "SuperTux é um jogo de plataforma 2D gratuito e de código aberto (licença GPLv3), inspirado nos clássicos Super Mario, em que você controla o Tux (o pinguim mascote do Linux) para resgatar Penny da fortaleza de Nolok",
+    "homepage": "https://github.com/wesleiferreira98/supertux",
+    "source": "https://github.com/wesleiferreira98/supertux",
+    "license": "MIT license",
+    "porter": {
+      "name": "Christian Haitian",
+      "url": "https://portmaster.games/porter/?name=Christian_Haitian"
+    },
+    "redistribution": {
+      "allowed": true,
+      "evidence": "https://github.com/wesleiferreira98/supertux?tab=MIT-1-ov-file"
+    }
+  },
+  "submitter": {
+    "name": "Christian Haitian",
+    "url": "https://portmaster.games/porter/?name=Christian_Haitian"
+  },
+  "release": {
+    "version": "1.0.0",
+    "revision": 1,
+    "channel": "stable",
+    "publishedAt": "2026-12-31T20:14:45.064Z",
+    "notes": "",
+    "variants": [
+      {
+        "id": "aarch64-portmaster",
+        "priority": 100,
+        "requiredCapabilities": [],
+        "compatibility": {
+          "architectures": [
+            "aarch64"
+          ],
+          "firmwares": {
+            "include": [
+              "darkos",
+              "rocknix",
+              "aurknix",
+              "muos"
+            ]
+          }
+        },
+        "requirements": {
+          "readyToRun": true,
+          "minimumRamMB": 128,
+          "analogSticks": 1,
+          "renderers": [],
+          "runtimes": []
+        },
+        "package": {
+          "path": "packages/supertux.zip",
+          "sizeBytes": 186491394,
+          "sha256": "82ef6f3f823976bc62e2463cb0b68cb4ae51c932b13caaac9432518b6cd38771"
+        },
+        "install": {
+          "portId": "supertux",
+          "paths": [
+            "SuperTux.sh",
+            "supertux"
+          ],
+          "userDataPaths": []
+        },
+        "checks": [
+          "hash",
+          "zip-layout",
+          "launcher",
+          "license"
+        ]
+      }
+    ]
+  }
+}
