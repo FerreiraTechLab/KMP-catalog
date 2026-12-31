@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "apotris",
+    "name": "Apotris",
+    "description": "Apotris is a block stacking game in the style of Tetris! It features satisfying graphics, responsive controls and a large amount of customization so that you can tailor the game to your preferences! There are 11 game-modes to explore, with various options to keep yourself entertained (or challenged).",
+    "homepage": "https://akouzoukos.com/apotris",
+    "source": "https://akouzoukos.com/apotris",
+    "license": "MIT",
+    "porter": {
+      "name": "akouzoukos",
+      "url": "https://akouzoukos.com/apotris"
+    },
+    "redistribution": {
+      "allowed": true,
+      "evidence": "https://akouzoukos.com/apotris"
+    }
+  },
+  "submitter": {
+    "name": "akouzoukos",
+    "url": "https://akouzoukos.com/apotris"
+  },
+  "release": {
+    "version": "1.0.0",
+    "revision": 1,
+    "channel": "stable",
+    "publishedAt": "2026-12-31T19:55:54.197Z",
+    "notes": "",
+    "variants": [
+      {
+        "id": "aarch64-portmaster",
+        "priority": 100,
+        "requiredCapabilities": [],
+        "compatibility": {
+          "architectures": [
+            "aarch64"
+          ],
+          "firmwares": {
+            "include": [
+              "darkos",
+              "rocknix",
+              "aurknix",
+              "muos"
+            ]
+          }
+        },
+        "requirements": {
+          "readyToRun": true,
+          "minimumRamMB": 128,
+          "analogSticks": 0,
+          "renderers": [],
+          "runtimes": []
+        },
+        "package": {
+          "path": "packages/apotris.zip",
+          "sizeBytes": 15062467,
+          "sha256": "377b634f75b56b4336beb8d01970f8348d9de011a8cf4990f8f2579196268423"
+        },
+        "install": {
+          "portId": "apotris",
+          "paths": [
+            "Apotris.sh",
+            "apotris"
+          ],
+          "userDataPaths": []
+        },
+        "checks": [
+          "hash",
+          "zip-layout",
+          "launcher",
+          "license"
+        ]
+      }
+    ]
+  }
+}
