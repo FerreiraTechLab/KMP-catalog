@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "nova2",
+    "name": "N.O.V.A 2",
+    "description": "N.O.V.A. 2: The Hero Rises Again (conhecido em português como N.O.V.A. 2: O Herói Ressurge) é um jogo eletrônico de tiro em primeira pessoa (FPS) de ficção científica desenvolvido e publicado pela Gameloft, lançado inicialmente em 16 de dezembro de 2010 para iOS.",
+    "homepage": "https://github.com/wesleiferreira98/N.O.V.A.-2",
+    "source": "https://github.com/wesleiferreira98/N.O.V.A.-2.git",
+    "license": "GNU GPL v3",
+    "porter": {
+      "name": "R36SPORTSBR",
+      "url": "https://web.telegram.org/a/#-1003920446881"
+    },
+    "redistribution": {
+      "allowed": true,
+      "evidence": "https://github.com/wesleiferreira98/N.O.V.A.-2?tab=GPL-3.0-1-ov-file"
+    }
+  },
+  "submitter": {
+    "name": "R36SPORTSBR",
+    "url": "https://web.telegram.org/a/#-1003920446881"
+  },
+  "release": {
+    "version": "1.0.0",
+    "revision": 1,
+    "channel": "stable",
+    "publishedAt": "2026-12-31T18:34:45.297Z",
+    "notes": "",
+    "variants": [
+      {
+        "id": "aarch64-portmaster",
+        "priority": 100,
+        "requiredCapabilities": [],
+        "compatibility": {
+          "architectures": [
+            "aarch64"
+          ],
+          "firmwares": {
+            "include": [
+              "darkos",
+              "rocknix",
+              "aurknix",
+              "archr",
+              "muos"
+            ]
+          }
+        },
+        "requirements": {
+          "readyToRun": true,
+          "minimumRamMB": 128,
+          "analogSticks": 2,
+          "renderers": [],
+          "runtimes": []
+        },
+        "package": {
+          "path": "packages/nova2.zip",
+          "sizeBytes": 565545334,
+          "sha256": "b9f6b9d480fbd8315a9cb087806528a1368de5b10a2c3a28aae6683373187d30"
+        },
+        "install": {
+          "portId": "nova2",
+          "paths": [
+            "N.O.V.A. 2.sh",
+            "nova2/"
+          ],
+          "userDataPaths": []
+        },
+        "checks": [
+          "hash",
+          "zip-layout",
+          "launcher",
+          "license"
+        ]
+      }
+    ]
+  }
+}
